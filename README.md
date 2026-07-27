@@ -4,9 +4,8 @@ My name is Marwan Boudiab
 Software Engineer
 -----------------
 
-Full Stack Engineer with experience in both functional and object-oriented programming (OOP). Passionate about building full-stack applications and skilled in developing cross-platform solutions.
+Software Engineer focused on architecting scalable applications across enterprise digital banking, production-ready AI systems, and interactive 3D web experiences. Experienced in contributing across core banking services, key application features, and complex workflows for a major digital banking platform starting from its early architectural stage.
 
-*   🌍  I'm based in Lebanon
 *   🖥️  See my portfolio at <a href="http://marwan-boudiab.com" target="_blank">marwan-boudiab.com</a>
 *   ✉️  You can contact me at [marwan.boudiab@outlook.com](mailto:marwan.boudiab@outlook.com)
 
